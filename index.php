@@ -8,22 +8,22 @@
         <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
         <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
     </div>
-    <div class="carousel-inner">
+    <div class="carousel-inner ratio ratio-21x9">
         <div class="carousel-item active">
-            <img src="Img/carousel/carousel1.jpg" alt="" class="img-fluid" />
+            <img src="Img/carousel/carousel1.jpg" alt="" class="w-100 h-100 object-fit-cover" />
             <div class="container">
                 <div class="carousel-caption text-start"></div>
             </div>
         </div>
         <div class="carousel-item">
-            <img src="Img/carousel/carousel2.jpg" alt="" class="img-fluid" />
+            <img src="Img/carousel/carousel2.jpg" alt="" class="w-100 h-100 object-fit-cover" />
 
             <div class="container">
                 <div class="carousel-caption text-end"></div>
             </div>
         </div>
         <div class="carousel-item">
-            <img src="Img/carousel/carousel3.jpg" alt="" class="img-fluid" />
+            <img src="Img/carousel/carousel3.jpg" alt="" class="w-100 h-100 object-fit-cover" />
 
             <div class="carousel-caption text-start carousel-justify mt-5">
                 <br /><br /><br />

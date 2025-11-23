@@ -47,7 +47,7 @@ if (isset($_POST['status_id'])) {
                             JOIN order_detail ON orders.id=order_detail.order_id
                             JOIN books ON order_detail.book_id=books.id
                             JOIN users ON orders.user_id=users.id
-                            JOIN order_status ON orders.order_status=order_status.id ORDER BY date DESC");
+                            JOIN order_status ON orders.order_status=order_status.id ORDER BY id DESC");
                 while ($row = mysqli_fetch_assoc($res)) { ?>
                     <tr>
                         <td> <?php echo $row['id'] ?> </td>
